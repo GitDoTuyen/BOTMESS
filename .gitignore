@@ -1,0 +1,12 @@
+node_modules/
+.env
+data/
+logs/
+config/admins.json
+config/groups.json
+api.js
+apigroq.js
+inspect-result.json
+live-inspect.json
+tools/get-gemini-key.js
+tools/extract-cookies.js
