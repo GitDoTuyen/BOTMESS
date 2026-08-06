@@ -6,6 +6,7 @@
 ![Node.js](https://img.shields.io/badge/Node.js-%3E%3D18.0.0-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![AI Powered](https://img.shields.io/badge/AI-Gemini%20%7C%20Groq%20%7C%20Grok-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
+![Author](https://img.shields.io/badge/Tác%20giả-DoTuyen-ff69b4?style=for-the-badge&logo=github&logoColor=white)
 
 **Bot AI thông minh cho Facebook Messenger — tự động trả lời, quản lý nhóm, giải trí và hơn thế nữa.**
 
@@ -343,6 +344,8 @@ MIT License — xem file [LICENSE](LICENSE) để biết thêm chi tiết.
 
 <div align="center">
 
-Made with 🐔 & ❤️ | **ChickenBot** — *Facebook Messenger AI Bot*
+Made with 🐔 & ❤️ by **[DoTuyen](https://github.com/GitDoTuyen)**
+
+**ChickenBot** — *Facebook Messenger AI Bot* | © 2026 DoTuyen
 
 </div>
